@@ -3608,5 +3608,45 @@
     "writngTrgetDscd": "062",
     "_firstSeen": "2026-12-04",
     "_lastSeen": "2026-12-04"
+  },
+  {
+    "nm": "이○운",
+    "age": 8,
+    "occrde": "20261204",
+    "sexdstnDscd": "남자",
+    "occrAdres": "서울특별시 성북구 아리랑로 ",
+    "writngTrgetDscd": "010",
+    "_firstSeen": "2026-12-04",
+    "_lastSeen": "2026-12-04"
+  },
+  {
+    "nm": "진○민",
+    "age": 36,
+    "occrde": "20261204",
+    "sexdstnDscd": "남자",
+    "occrAdres": "메가커피 숙대점",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-04",
+    "_lastSeen": "2026-12-04"
+  },
+  {
+    "nm": "정○임",
+    "age": 78,
+    "occrde": "20261204",
+    "sexdstnDscd": "여자",
+    "occrAdres": "영귀미면 신봉로 154",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-04",
+    "_lastSeen": "2026-12-04"
+  },
+  {
+    "nm": "권○희",
+    "age": 13,
+    "occrde": "20261204",
+    "sexdstnDscd": "남자",
+    "occrAdres": "서울특별시 양천구 신정로 ",
+    "writngTrgetDscd": "010",
+    "_firstSeen": "2026-12-04",
+    "_lastSeen": "2026-12-04"
   }
 ]
