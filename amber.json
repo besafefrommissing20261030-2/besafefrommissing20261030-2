@@ -3648,5 +3648,25 @@
     "writngTrgetDscd": "010",
     "_firstSeen": "2026-12-04",
     "_lastSeen": "2026-12-05"
+  },
+  {
+    "nm": "김○란",
+    "age": 31,
+    "occrde": "20261205",
+    "sexdstnDscd": "여자",
+    "occrAdres": "충청북도 청주시 흥덕구 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-05",
+    "_lastSeen": "2026-12-05"
+  },
+  {
+    "nm": "석○구",
+    "age": 64,
+    "occrde": "20261205",
+    "sexdstnDscd": "남자",
+    "occrAdres": "충북 청주시청원구 내수읍 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-05",
+    "_lastSeen": "2026-12-05"
   }
 ]
