@@ -3708,5 +3708,55 @@
     "writngTrgetDscd": "070",
     "_firstSeen": "2026-12-06",
     "_lastSeen": "2026-12-06"
+  },
+  {
+    "nm": "양○자",
+    "age": 78,
+    "occrde": "20261206",
+    "sexdstnDscd": "여자",
+    "occrAdres": "경기도 평택시 안현로서6길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-06",
+    "_lastSeen": "2026-12-06"
+  },
+  {
+    "nm": "최○기",
+    "age": 66,
+    "occrde": "20261206",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경기도 부천시 소사구 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-06",
+    "_lastSeen": "2026-12-06"
+  },
+  {
+    "nm": "양○철",
+    "age": 67,
+    "occrde": "20261205",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경기도 화성시 병점구 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-06",
+    "_lastSeen": "2026-12-06"
+  },
+  {
+    "nm": "박○재",
+    "age": 58,
+    "occrde": "20261205",
+    "sexdstnDscd": "남자",
+    "occrAdres": "부산광역시 서구 자갈치로 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-06",
+    "_lastSeen": "2026-12-06"
+  },
+  {
+    "nm": "박○건",
+    "age": 29,
+    "occrde": "20261205",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경기도 수원시 권선구 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-06",
+    "_lastSeen": "2026-12-06"
   }
 ]
