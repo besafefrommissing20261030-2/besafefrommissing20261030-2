@@ -3818,5 +3818,45 @@
     "writngTrgetDscd": "062",
     "_firstSeen": "2026-12-07",
     "_lastSeen": "2026-12-07"
+  },
+  {
+    "nm": "이○영",
+    "age": 51,
+    "occrde": "20261207",
+    "sexdstnDscd": "남자",
+    "occrAdres": "서울특별시 중구 을지로 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-07",
+    "_lastSeen": "2026-12-07"
+  },
+  {
+    "nm": "김○윤",
+    "age": 17,
+    "occrde": "20261207",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경기도 오산시 세교동 ",
+    "writngTrgetDscd": "010",
+    "_firstSeen": "2026-12-07",
+    "_lastSeen": "2026-12-07"
+  },
+  {
+    "nm": "홍○옥",
+    "age": 89,
+    "occrde": "20261207",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경기도 남양주시 덕소로 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-07",
+    "_lastSeen": "2026-12-07"
+  },
+  {
+    "nm": "이○옥",
+    "age": 81,
+    "occrde": "20261207",
+    "sexdstnDscd": "남자",
+    "occrAdres": "인천 부평구 산곡로 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-07",
+    "_lastSeen": "2026-12-07"
   }
 ]
