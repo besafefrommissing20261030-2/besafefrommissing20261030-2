@@ -3918,5 +3918,45 @@
     "writngTrgetDscd": "010",
     "_firstSeen": "2026-12-08",
     "_lastSeen": "2026-12-08"
+  },
+  {
+    "nm": "차○훈",
+    "age": 75,
+    "occrde": "20261208",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경기 용인시처인구 금학로1번길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-08",
+    "_lastSeen": "2026-12-08"
+  },
+  {
+    "nm": "김○희",
+    "age": 53,
+    "occrde": "20261208",
+    "sexdstnDscd": "남자",
+    "occrAdres": "서울 노원구 노원로16길 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-08",
+    "_lastSeen": "2026-12-08"
+  },
+  {
+    "nm": "김○근",
+    "age": 75,
+    "occrde": "20261207",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경기도 성남시 중원구 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-08",
+    "_lastSeen": "2026-12-08"
+  },
+  {
+    "nm": "박○배",
+    "age": 67,
+    "occrde": "20261206",
+    "sexdstnDscd": "남자",
+    "occrAdres": "서울특별시 송파구 올림픽로10길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-08",
+    "_lastSeen": "2026-12-08"
   }
 ]
