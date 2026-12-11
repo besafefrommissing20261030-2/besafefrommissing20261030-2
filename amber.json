@@ -4108,5 +4108,95 @@
     "writngTrgetDscd": "010",
     "_firstSeen": "2026-12-11",
     "_lastSeen": "2026-12-11"
+  },
+  {
+    "nm": "강○경",
+    "age": 58,
+    "occrde": "20261211",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경남 창원시진해구 청안동 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-11",
+    "_lastSeen": "2026-12-11"
+  },
+  {
+    "nm": "이○황",
+    "age": 83,
+    "occrde": "20261211",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경기 부천시원미구 석천로60번길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-11",
+    "_lastSeen": "2026-12-11"
+  },
+  {
+    "nm": "최○진",
+    "age": 16,
+    "occrde": "20261211",
+    "sexdstnDscd": "여자",
+    "occrAdres": "서울특별시 용산구 독서당로 ",
+    "writngTrgetDscd": "010",
+    "_firstSeen": "2026-12-11",
+    "_lastSeen": "2026-12-11"
+  },
+  {
+    "nm": "박○희",
+    "age": 71,
+    "occrde": "20261211",
+    "sexdstnDscd": "여자",
+    "occrAdres": "부산광역시 수영구 광남로172번길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-11",
+    "_lastSeen": "2026-12-11"
+  },
+  {
+    "nm": "홍○자",
+    "age": 70,
+    "occrde": "20261211",
+    "sexdstnDscd": "여자",
+    "occrAdres": "부산 북구 사상로558번다길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-11",
+    "_lastSeen": "2026-12-11"
+  },
+  {
+    "nm": "여○구",
+    "age": 83,
+    "occrde": "20261211",
+    "sexdstnDscd": "남자",
+    "occrAdres": "대전 유성구 성북로154번길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-11",
+    "_lastSeen": "2026-12-11"
+  },
+  {
+    "nm": "성○웅",
+    "age": 85,
+    "occrde": "20261211",
+    "sexdstnDscd": "남자",
+    "occrAdres": "서울특별시 성북구 화랑로21가길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-11",
+    "_lastSeen": "2026-12-11"
+  },
+  {
+    "nm": "노○래",
+    "age": 68,
+    "occrde": "20261211",
+    "sexdstnDscd": "남자",
+    "occrAdres": "인천광역시 미추홀구 석바위로 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-11",
+    "_lastSeen": "2026-12-11"
+  },
+  {
+    "nm": "김○경",
+    "age": 51,
+    "occrde": "20261209",
+    "sexdstnDscd": "여자",
+    "occrAdres": "울산 중구 학성로 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-11",
+    "_lastSeen": "2026-12-11"
   }
 ]
