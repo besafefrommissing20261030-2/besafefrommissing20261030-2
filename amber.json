@@ -4328,5 +4328,45 @@
     "writngTrgetDscd": "062",
     "_firstSeen": "2026-12-13",
     "_lastSeen": "2026-12-13"
+  },
+  {
+    "nm": "김○철",
+    "age": 86,
+    "occrde": "20261213",
+    "sexdstnDscd": "남자",
+    "occrAdres": "대구광역시 달서구 와룡로32길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-13",
+    "_lastSeen": "2026-12-13"
+  },
+  {
+    "nm": "민○우",
+    "age": 8,
+    "occrde": "20261213",
+    "sexdstnDscd": "남자",
+    "occrAdres": "서울특별시 강서구 공항대로8길 ",
+    "writngTrgetDscd": "061",
+    "_firstSeen": "2026-12-13",
+    "_lastSeen": "2026-12-13"
+  },
+  {
+    "nm": "김○학",
+    "age": 84,
+    "occrde": "20261213",
+    "sexdstnDscd": "남자",
+    "occrAdres": "서울특별시 노원구 한글비석로 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-13",
+    "_lastSeen": "2026-12-13"
+  },
+  {
+    "nm": "이○현",
+    "age": 80,
+    "occrde": "20261212",
+    "sexdstnDscd": "남자",
+    "occrAdres": "대전광역시 중구 선화서로29번길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-13",
+    "_lastSeen": "2026-12-13"
   }
 ]
