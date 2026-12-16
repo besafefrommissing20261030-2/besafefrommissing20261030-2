@@ -4538,5 +4538,45 @@
     "writngTrgetDscd": "010",
     "_firstSeen": "2026-12-16",
     "_lastSeen": "2026-12-16"
+  },
+  {
+    "nm": "김○희",
+    "age": 71,
+    "occrde": "20261216",
+    "sexdstnDscd": "여자",
+    "occrAdres": "광주 장흥군 관산읍 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-16",
+    "_lastSeen": "2026-12-16"
+  },
+  {
+    "nm": "방○연",
+    "age": 15,
+    "occrde": "20261216",
+    "sexdstnDscd": "여자",
+    "occrAdres": "경기도 고양시 일산동구 ",
+    "writngTrgetDscd": "010",
+    "_firstSeen": "2026-12-16",
+    "_lastSeen": "2026-12-16"
+  },
+  {
+    "nm": "이○석",
+    "age": 71,
+    "occrde": "20261215",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경기도 남양주시 가곡로89번길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-16",
+    "_lastSeen": "2026-12-16"
+  },
+  {
+    "nm": "이○이",
+    "age": 80,
+    "occrde": "20261214",
+    "sexdstnDscd": "여자",
+    "occrAdres": "경기도 고양시 일산서구 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-16",
+    "_lastSeen": "2026-12-16"
   }
 ]
