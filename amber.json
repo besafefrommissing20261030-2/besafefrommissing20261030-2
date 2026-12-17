@@ -4628,5 +4628,55 @@
     "writngTrgetDscd": "070",
     "_firstSeen": "2026-12-17",
     "_lastSeen": "2026-12-17"
+  },
+  {
+    "nm": "장○선",
+    "age": 75,
+    "occrde": "20261216",
+    "sexdstnDscd": "여자",
+    "occrAdres": "경북 경주시 강동면 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-17",
+    "_lastSeen": "2026-12-17"
+  },
+  {
+    "nm": "백○현",
+    "age": 20,
+    "occrde": "20261217",
+    "sexdstnDscd": "남자",
+    "occrAdres": "부산광역시 수영구 광일로20번길 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-17",
+    "_lastSeen": "2026-12-17"
+  },
+  {
+    "nm": "이○지",
+    "age": 56,
+    "occrde": "20261216",
+    "sexdstnDscd": "여자",
+    "occrAdres": "경상남도 진주시 촉석로141번길 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-17",
+    "_lastSeen": "2026-12-17"
+  },
+  {
+    "nm": "전○수",
+    "age": 63,
+    "occrde": "20261123",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경기도 용인시 기흥구 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-17",
+    "_lastSeen": "2026-12-17"
+  },
+  {
+    "nm": "조○근",
+    "age": 67,
+    "occrde": "20261215",
+    "sexdstnDscd": "남자",
+    "occrAdres": "세종 특별자치시 도담동 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-17",
+    "_lastSeen": "2026-12-17"
   }
 ]
