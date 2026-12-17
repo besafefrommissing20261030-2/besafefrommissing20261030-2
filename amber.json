@@ -4678,5 +4678,55 @@
     "writngTrgetDscd": "062",
     "_firstSeen": "2026-12-17",
     "_lastSeen": "2026-12-17"
+  },
+  {
+    "nm": "이○윤",
+    "age": 92,
+    "occrde": "20261217",
+    "sexdstnDscd": "남자",
+    "occrAdres": "서울 양천구 신월동 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-17",
+    "_lastSeen": "2026-12-17"
+  },
+  {
+    "nm": "정○형",
+    "age": 79,
+    "occrde": "20261217",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경기 성남시분당구 벌말로 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-17",
+    "_lastSeen": "2026-12-17"
+  },
+  {
+    "nm": "조○호",
+    "age": 75,
+    "occrde": "20261217",
+    "sexdstnDscd": "남자",
+    "occrAdres": "인천광역시 부평구 십정동 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-17",
+    "_lastSeen": "2026-12-17"
+  },
+  {
+    "nm": "서○자",
+    "age": 85,
+    "occrde": "20261217",
+    "sexdstnDscd": "여자",
+    "occrAdres": "대구 북구 호암로 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-17",
+    "_lastSeen": "2026-12-17"
+  },
+  {
+    "nm": "유○열",
+    "age": 96,
+    "occrde": "20261217",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경기도 안양시 만안구 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-17",
+    "_lastSeen": "2026-12-17"
   }
 ]
