@@ -4748,5 +4748,35 @@
     "writngTrgetDscd": "070",
     "_firstSeen": "2026-12-18",
     "_lastSeen": "2026-12-18"
+  },
+  {
+    "nm": "백○순",
+    "age": 83,
+    "occrde": "20261218",
+    "sexdstnDscd": "여자",
+    "occrAdres": "서울 도봉구 방학로10길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-18",
+    "_lastSeen": "2026-12-18"
+  },
+  {
+    "nm": "구○회",
+    "age": 82,
+    "occrde": "20261218",
+    "sexdstnDscd": "남자",
+    "occrAdres": "대구광역시 서구 당산로 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-18",
+    "_lastSeen": "2026-12-18"
+  },
+  {
+    "nm": "김○화",
+    "age": 72,
+    "occrde": "20261218",
+    "sexdstnDscd": "남자",
+    "occrAdres": "부산광역시 남구 못골번영로 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-18",
+    "_lastSeen": "2026-12-18"
   }
 ]
