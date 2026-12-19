@@ -4788,5 +4788,55 @@
     "writngTrgetDscd": "010",
     "_firstSeen": "2026-12-19",
     "_lastSeen": "2026-12-19"
+  },
+  {
+    "nm": "최○돌",
+    "age": 68,
+    "occrde": "20261219",
+    "sexdstnDscd": "여자",
+    "occrAdres": "울산광역시 남구 선암동 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-19",
+    "_lastSeen": "2026-12-19"
+  },
+  {
+    "nm": "이○현",
+    "age": 12,
+    "occrde": "20261219",
+    "sexdstnDscd": "남자",
+    "occrAdres": "대구광역시 중구 동성로2길 ",
+    "writngTrgetDscd": "010",
+    "_firstSeen": "2026-12-19",
+    "_lastSeen": "2026-12-19"
+  },
+  {
+    "nm": "장○세",
+    "age": 79,
+    "occrde": "20261219",
+    "sexdstnDscd": "남자",
+    "occrAdres": "서울 강북구 삼양로20길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-19",
+    "_lastSeen": "2026-12-19"
+  },
+  {
+    "nm": "양○훈",
+    "age": 67,
+    "occrde": "20261219",
+    "sexdstnDscd": "남자",
+    "occrAdres": "문민빌딩 2층 우리들데이케어센터",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-19",
+    "_lastSeen": "2026-12-19"
+  },
+  {
+    "nm": "박○건",
+    "age": 29,
+    "occrde": "20261219",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경기 수원시권선구 서호서로 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-19",
+    "_lastSeen": "2026-12-19"
   }
 ]
