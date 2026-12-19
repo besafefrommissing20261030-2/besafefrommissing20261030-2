@@ -4778,5 +4778,15 @@
     "writngTrgetDscd": "070",
     "_firstSeen": "2026-12-18",
     "_lastSeen": "2026-12-19"
+  },
+  {
+    "nm": "김○우",
+    "age": 17,
+    "occrde": "20261216",
+    "sexdstnDscd": "남자",
+    "occrAdres": "세종 특별자치시 누리로 ",
+    "writngTrgetDscd": "010",
+    "_firstSeen": "2026-12-19",
+    "_lastSeen": "2026-12-19"
   }
 ]
