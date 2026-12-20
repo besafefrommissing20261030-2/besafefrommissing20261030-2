@@ -4848,5 +4848,65 @@
     "writngTrgetDscd": "070",
     "_firstSeen": "2026-12-20",
     "_lastSeen": "2026-12-20"
+  },
+  {
+    "nm": "권○자",
+    "age": 82,
+    "occrde": "20261220",
+    "sexdstnDscd": "여자",
+    "occrAdres": "서울 광진구 영화사로 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-20",
+    "_lastSeen": "2026-12-20"
+  },
+  {
+    "nm": "조○숙",
+    "age": 69,
+    "occrde": "20261220",
+    "sexdstnDscd": "여자",
+    "occrAdres": "대구 달서구 본동 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-20",
+    "_lastSeen": "2026-12-20"
+  },
+  {
+    "nm": "남○덕",
+    "age": 41,
+    "occrde": "20261219",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경기 수원시팔달구 팔달로173번길 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-20",
+    "_lastSeen": "2026-12-20"
+  },
+  {
+    "nm": "김○천",
+    "age": 59,
+    "occrde": "20261220",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경상남도 진주시 동부로 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-20",
+    "_lastSeen": "2026-12-20"
+  },
+  {
+    "nm": "박○태",
+    "age": 88,
+    "occrde": "20261220",
+    "sexdstnDscd": "남자",
+    "occrAdres": "대구 달성군 화원읍 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-20",
+    "_lastSeen": "2026-12-20"
+  },
+  {
+    "nm": "김○철",
+    "age": 75,
+    "occrde": "20261220",
+    "sexdstnDscd": "남자",
+    "occrAdres": "서울특별시 동작구 대방동 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-20",
+    "_lastSeen": "2026-12-20"
   }
 ]
