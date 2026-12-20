@@ -5468,5 +5468,15 @@
     "writngTrgetDscd": "010",
     "_firstSeen": "2026-12-20",
     "_lastSeen": "2026-12-20"
+  },
+  {
+    "nm": "정○자",
+    "age": 82,
+    "occrde": "20261219",
+    "sexdstnDscd": "여자",
+    "occrAdres": "전남광주통합특별시 강진군 학장용산길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-20",
+    "_lastSeen": "2026-12-20"
   }
 ]
