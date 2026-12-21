@@ -4928,5 +4928,95 @@
     "writngTrgetDscd": "070",
     "_firstSeen": "2026-12-21",
     "_lastSeen": "2026-12-21"
+  },
+  {
+    "nm": "송○원",
+    "age": 76,
+    "occrde": "20261221",
+    "sexdstnDscd": "남자",
+    "occrAdres": "강원 양양군 양양읍 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-21",
+    "_lastSeen": "2026-12-21"
+  },
+  {
+    "nm": "이○노",
+    "age": 74,
+    "occrde": "20261221",
+    "sexdstnDscd": "남자",
+    "occrAdres": "충주시 용산동 소재",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-21",
+    "_lastSeen": "2026-12-21"
+  },
+  {
+    "nm": "김○영",
+    "age": 12,
+    "occrde": "20261221",
+    "sexdstnDscd": "여자",
+    "occrAdres": "울산광역시 울주군 반천강변길 ",
+    "writngTrgetDscd": "010",
+    "_firstSeen": "2026-12-21",
+    "_lastSeen": "2026-12-21"
+  },
+  {
+    "nm": "박○래",
+    "age": 84,
+    "occrde": "20261221",
+    "sexdstnDscd": "남자",
+    "occrAdres": "서오릉로 10길 13-7,B01호",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-21",
+    "_lastSeen": "2026-12-21"
+  },
+  {
+    "nm": "구○옥",
+    "age": 92,
+    "occrde": "20261221",
+    "sexdstnDscd": "여자",
+    "occrAdres": "강원특별자치도 원주시 서원대로 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-21",
+    "_lastSeen": "2026-12-21"
+  },
+  {
+    "nm": "황○남",
+    "age": 49,
+    "occrde": "20261220",
+    "sexdstnDscd": "여자",
+    "occrAdres": "강원특별자치도 속초시 만천길 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-21",
+    "_lastSeen": "2026-12-21"
+  },
+  {
+    "nm": "이○경",
+    "age": 34,
+    "occrde": "20261221",
+    "sexdstnDscd": "여자",
+    "occrAdres": "부산광역시 북구 덕천동 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-21",
+    "_lastSeen": "2026-12-21"
+  },
+  {
+    "nm": "조○경",
+    "age": 53,
+    "occrde": "20261218",
+    "sexdstnDscd": "여자",
+    "occrAdres": "서울특별시 강북구 수유동 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-21",
+    "_lastSeen": "2026-12-21"
+  },
+  {
+    "nm": "성○구",
+    "age": 40,
+    "occrde": "20261220",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경남 진주시 상대동,진주시 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-21",
+    "_lastSeen": "2026-12-21"
   }
 ]
