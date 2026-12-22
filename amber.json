@@ -5038,5 +5038,95 @@
     "writngTrgetDscd": "010",
     "_firstSeen": "2026-12-22",
     "_lastSeen": "2026-12-22"
+  },
+  {
+    "nm": "나○복",
+    "age": 91,
+    "occrde": "20261222",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경기 고양시덕양구 동산2로 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-22",
+    "_lastSeen": "2026-12-22"
+  },
+  {
+    "nm": "이○훈",
+    "age": 51,
+    "occrde": "20261222",
+    "sexdstnDscd": "남자",
+    "occrAdres": "울산 중구 서원10길 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-22",
+    "_lastSeen": "2026-12-22"
+  },
+  {
+    "nm": "이○자",
+    "age": 82,
+    "occrde": "20261222",
+    "sexdstnDscd": "여자",
+    "occrAdres": "인천광역시 미추홀구 아암대로 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-22",
+    "_lastSeen": "2026-12-22"
+  },
+  {
+    "nm": "박○오",
+    "age": 79,
+    "occrde": "20261221",
+    "sexdstnDscd": "남자",
+    "occrAdres": "서울특별시 성북구 종암로10길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-22",
+    "_lastSeen": "2026-12-22"
+  },
+  {
+    "nm": "장○순",
+    "age": 60,
+    "occrde": "20261222",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경기도 부천시 원미구 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-22",
+    "_lastSeen": "2026-12-22"
+  },
+  {
+    "nm": "권○호",
+    "age": 43,
+    "occrde": "20261222",
+    "sexdstnDscd": "남자",
+    "occrAdres": "전북특별자치도 전주시 완산구 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-22",
+    "_lastSeen": "2026-12-22"
+  },
+  {
+    "nm": "박○성",
+    "age": 41,
+    "occrde": "20261222",
+    "sexdstnDscd": "남자",
+    "occrAdres": "서울 노원구 공릉동 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-22",
+    "_lastSeen": "2026-12-22"
+  },
+  {
+    "nm": "이○섭",
+    "age": 17,
+    "occrde": "20261221",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경기도 하남시 광암동 ",
+    "writngTrgetDscd": "010",
+    "_firstSeen": "2026-12-22",
+    "_lastSeen": "2026-12-22"
+  },
+  {
+    "nm": "기○린",
+    "age": 14,
+    "occrde": "20261219",
+    "sexdstnDscd": "여자",
+    "occrAdres": "울산광역시 중구 유곡동 ",
+    "writngTrgetDscd": "010",
+    "_firstSeen": "2026-12-22",
+    "_lastSeen": "2026-12-22"
   }
 ]
