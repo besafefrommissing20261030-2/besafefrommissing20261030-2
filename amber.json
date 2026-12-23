@@ -5138,5 +5138,35 @@
     "writngTrgetDscd": "070",
     "_firstSeen": "2026-12-23",
     "_lastSeen": "2026-12-23"
+  },
+  {
+    "nm": "이○국",
+    "age": 86,
+    "occrde": "20261223",
+    "sexdstnDscd": "남자",
+    "occrAdres": "평택시 팽성읍 대사로 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-23",
+    "_lastSeen": "2026-12-23"
+  },
+  {
+    "nm": "송○석",
+    "age": 31,
+    "occrde": "20261221",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경상남도 김해시 함박로 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-23",
+    "_lastSeen": "2026-12-23"
+  },
+  {
+    "nm": "엄○숙",
+    "age": 70,
+    "occrde": "20261222",
+    "sexdstnDscd": "여자",
+    "occrAdres": "서울 광진구 화양동 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-23",
+    "_lastSeen": "2026-12-23"
   }
 ]
