@@ -5208,5 +5208,55 @@
     "writngTrgetDscd": "070",
     "_firstSeen": "2026-12-24",
     "_lastSeen": "2026-12-24"
+  },
+  {
+    "nm": "이○식",
+    "age": 80,
+    "occrde": "20261224",
+    "sexdstnDscd": "남자",
+    "occrAdres": "부산 영도구 상리로 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-24",
+    "_lastSeen": "2026-12-24"
+  },
+  {
+    "nm": "송○미",
+    "age": 60,
+    "occrde": "20261224",
+    "sexdstnDscd": "여자",
+    "occrAdres": "대전 중구 중촌동 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-24",
+    "_lastSeen": "2026-12-24"
+  },
+  {
+    "nm": "김○연",
+    "age": 23,
+    "occrde": "20261224",
+    "sexdstnDscd": "여자",
+    "occrAdres": "경상북도 안동시 경동로 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-24",
+    "_lastSeen": "2026-12-24"
+  },
+  {
+    "nm": "구○준",
+    "age": 26,
+    "occrde": "20261224",
+    "sexdstnDscd": "남자",
+    "occrAdres": "서울 성북구 월곡역",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-24",
+    "_lastSeen": "2026-12-24"
+  },
+  {
+    "nm": "성○수",
+    "age": 90,
+    "occrde": "20261224",
+    "sexdstnDscd": "남자",
+    "occrAdres": "부산광역시 사상구 주례동 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-24",
+    "_lastSeen": "2026-12-24"
   }
 ]
