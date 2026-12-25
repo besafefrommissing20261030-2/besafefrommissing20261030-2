@@ -5268,5 +5268,55 @@
     "writngTrgetDscd": "070",
     "_firstSeen": "2026-12-25",
     "_lastSeen": "2026-12-25"
+  },
+  {
+    "nm": "이○용",
+    "age": 89,
+    "occrde": "20261225",
+    "sexdstnDscd": "남자",
+    "occrAdres": "서울특별시 성북구 성북로4길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-25",
+    "_lastSeen": "2026-12-25"
+  },
+  {
+    "nm": "김○민",
+    "age": 92,
+    "occrde": "20261224",
+    "sexdstnDscd": "남자",
+    "occrAdres": "부산광역시 사하구 사리로 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-25",
+    "_lastSeen": "2026-12-25"
+  },
+  {
+    "nm": "성○순",
+    "age": 98,
+    "occrde": "20261225",
+    "sexdstnDscd": "여자",
+    "occrAdres": "서울특별시 강서구 등촌로13자길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-25",
+    "_lastSeen": "2026-12-25"
+  },
+  {
+    "nm": "박○원",
+    "age": 74,
+    "occrde": "20261224",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경상남도 진주시 천수로152번길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-25",
+    "_lastSeen": "2026-12-25"
+  },
+  {
+    "nm": "정○성",
+    "age": 37,
+    "occrde": "20261223",
+    "sexdstnDscd": "남자",
+    "occrAdres": "서울 강북구 솔샘로 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-25",
+    "_lastSeen": "2026-12-25"
   }
 ]
