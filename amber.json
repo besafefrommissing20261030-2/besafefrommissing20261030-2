@@ -5398,5 +5398,65 @@
     "writngTrgetDscd": "062",
     "_firstSeen": "2026-12-27",
     "_lastSeen": "2026-12-27"
+  },
+  {
+    "nm": "신○민",
+    "age": 20,
+    "occrde": "20261227",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경상북도 경주시 북성로 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-27",
+    "_lastSeen": "2026-12-27"
+  },
+  {
+    "nm": "박○영",
+    "age": 9,
+    "occrde": "20261227",
+    "sexdstnDscd": "남자",
+    "occrAdres": "인천광역시 부평구 십정동 ",
+    "writngTrgetDscd": "010",
+    "_firstSeen": "2026-12-27",
+    "_lastSeen": "2026-12-27"
+  },
+  {
+    "nm": "오○희",
+    "age": 80,
+    "occrde": "20261227",
+    "sexdstnDscd": "여자",
+    "occrAdres": "서울특별시 양천구 목동동로 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-27",
+    "_lastSeen": "2026-12-27"
+  },
+  {
+    "nm": "이○숙",
+    "age": 61,
+    "occrde": "20261227",
+    "sexdstnDscd": "여자",
+    "occrAdres": "충남 보령시 주공로 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-27",
+    "_lastSeen": "2026-12-27"
+  },
+  {
+    "nm": "김○숙",
+    "age": 55,
+    "occrde": "20261227",
+    "sexdstnDscd": "여자",
+    "occrAdres": "서울 양천구 신월로19길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-27",
+    "_lastSeen": "2026-12-27"
+  },
+  {
+    "nm": "P○○○○○○○○○○○○○○○○○E",
+    "age": 17,
+    "occrde": "20261226",
+    "sexdstnDscd": "여자",
+    "occrAdres": "경상남도 거제시 옥포로16길 ",
+    "writngTrgetDscd": "010",
+    "_firstSeen": "2026-12-27",
+    "_lastSeen": "2026-12-27"
   }
 ]
