@@ -5378,5 +5378,25 @@
     "writngTrgetDscd": "010",
     "_firstSeen": "2026-12-27",
     "_lastSeen": "2026-12-27"
+  },
+  {
+    "nm": "장○춘",
+    "age": 89,
+    "occrde": "20261227",
+    "sexdstnDscd": "남자",
+    "occrAdres": "103동 303호",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-27",
+    "_lastSeen": "2026-12-27"
+  },
+  {
+    "nm": "김○일",
+    "age": 67,
+    "occrde": "20261227",
+    "sexdstnDscd": "남자",
+    "occrAdres": "충청남도 논산시 한전2길 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-27",
+    "_lastSeen": "2026-12-27"
   }
 ]
