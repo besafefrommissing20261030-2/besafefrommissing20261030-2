@@ -5458,5 +5458,25 @@
     "writngTrgetDscd": "010",
     "_firstSeen": "2026-12-27",
     "_lastSeen": "2026-12-28"
+  },
+  {
+    "nm": "박○희",
+    "age": 58,
+    "occrde": "20261227",
+    "sexdstnDscd": "여자",
+    "occrAdres": "경기 부천시오정구 고강로72번길 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-28",
+    "_lastSeen": "2026-12-28"
+  },
+  {
+    "nm": "이○곤",
+    "age": 65,
+    "occrde": "20261227",
+    "sexdstnDscd": "남자",
+    "occrAdres": "대구광역시 북구 연암로28길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-28",
+    "_lastSeen": "2026-12-28"
   }
 ]
