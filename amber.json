@@ -5478,5 +5478,55 @@
     "writngTrgetDscd": "070",
     "_firstSeen": "2026-12-28",
     "_lastSeen": "2026-12-28"
+  },
+  {
+    "nm": "곽○희",
+    "age": 82,
+    "occrde": "20261228",
+    "sexdstnDscd": "여자",
+    "occrAdres": "충청남도 부여군 양화서로120번길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-28",
+    "_lastSeen": "2026-12-28"
+  },
+  {
+    "nm": "김○환",
+    "age": 72,
+    "occrde": "20261228",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경기 성남시분당구 야탑동 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-28",
+    "_lastSeen": "2026-12-28"
+  },
+  {
+    "nm": "박○준",
+    "age": 25,
+    "occrde": "20261228",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경기도 남양주시 먹갓로서길 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-28",
+    "_lastSeen": "2026-12-28"
+  },
+  {
+    "nm": "서○수",
+    "age": 61,
+    "occrde": "20261228",
+    "sexdstnDscd": "남자",
+    "occrAdres": "대구광역시 중구 동덕로 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-28",
+    "_lastSeen": "2026-12-28"
+  },
+  {
+    "nm": "김○물",
+    "age": 36,
+    "occrde": "20261228",
+    "sexdstnDscd": "여자",
+    "occrAdres": "부산광역시 사상구 사상로 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-28",
+    "_lastSeen": "2026-12-28"
   }
 ]
