@@ -5568,5 +5568,75 @@
     "writngTrgetDscd": "062",
     "_firstSeen": "2026-12-29",
     "_lastSeen": "2026-12-29"
+  },
+  {
+    "nm": "박○화",
+    "age": 55,
+    "occrde": "20261228",
+    "sexdstnDscd": "여자",
+    "occrAdres": "경상북도 김천시 학사대5길 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-29",
+    "_lastSeen": "2026-12-29"
+  },
+  {
+    "nm": "전○지",
+    "age": 41,
+    "occrde": "20261228",
+    "sexdstnDscd": "여자",
+    "occrAdres": "서울 노원구 월계동 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-29",
+    "_lastSeen": "2026-12-29"
+  },
+  {
+    "nm": "이○우",
+    "age": 42,
+    "occrde": "20261229",
+    "sexdstnDscd": "남자",
+    "occrAdres": "서울특별시 송파구 토성로 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-29",
+    "_lastSeen": "2026-12-29"
+  },
+  {
+    "nm": "이○춘",
+    "age": 86,
+    "occrde": "20261229",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경기 안산시상록구 웃말3길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-29",
+    "_lastSeen": "2026-12-29"
+  },
+  {
+    "nm": "홍○희",
+    "age": 75,
+    "occrde": "20261229",
+    "sexdstnDscd": "여자",
+    "occrAdres": "서울특별시 중구 을지로 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-29",
+    "_lastSeen": "2026-12-29"
+  },
+  {
+    "nm": "김○용",
+    "age": 53,
+    "occrde": "20261228",
+    "sexdstnDscd": "남자",
+    "occrAdres": "서울특별시 관악구 남현4길 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-29",
+    "_lastSeen": "2026-12-29"
+  },
+  {
+    "nm": "김○환",
+    "age": 72,
+    "occrde": "20261227",
+    "sexdstnDscd": "남자",
+    "occrAdres": "서울특별시 강남구 광평로56길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-29",
+    "_lastSeen": "2026-12-29"
   }
 ]
