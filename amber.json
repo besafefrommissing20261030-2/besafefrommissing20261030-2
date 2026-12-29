@@ -5528,5 +5528,45 @@
     "writngTrgetDscd": "062",
     "_firstSeen": "2026-12-28",
     "_lastSeen": "2026-12-29"
+  },
+  {
+    "nm": "Y○○○○○○○○○○○○O",
+    "age": 76,
+    "occrde": "20261229",
+    "sexdstnDscd": "여자",
+    "occrAdres": "부산광역시 중구 구덕로 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-29",
+    "_lastSeen": "2026-12-29"
+  },
+  {
+    "nm": "G○○○○○○○○○○○○○○○○N",
+    "age": 10,
+    "occrde": "20261228",
+    "sexdstnDscd": "남자",
+    "occrAdres": "서울특별시 중구 다산로39가길 ",
+    "writngTrgetDscd": "010",
+    "_firstSeen": "2026-12-29",
+    "_lastSeen": "2026-12-29"
+  },
+  {
+    "nm": "조○근",
+    "age": 67,
+    "occrde": "20261229",
+    "sexdstnDscd": "남자",
+    "occrAdres": "세종 특별자치시 도담동 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-29",
+    "_lastSeen": "2026-12-29"
+  },
+  {
+    "nm": "이○세",
+    "age": 38,
+    "occrde": "20261228",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경북 울진군 후포면 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-29",
+    "_lastSeen": "2026-12-29"
   }
 ]
