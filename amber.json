@@ -5738,5 +5738,75 @@
     "writngTrgetDscd": "070",
     "_firstSeen": "2026-12-31",
     "_lastSeen": "2026-12-31"
+  },
+  {
+    "nm": "윤○자",
+    "age": 72,
+    "occrde": "20261231",
+    "sexdstnDscd": "여자",
+    "occrAdres": "울산 동구 방어진순환도로 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-31",
+    "_lastSeen": "2026-12-31"
+  },
+  {
+    "nm": "김○옥",
+    "age": 63,
+    "occrde": "20261230",
+    "sexdstnDscd": "여자",
+    "occrAdres": "부산 남구 유엔로 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-31",
+    "_lastSeen": "2026-12-31"
+  },
+  {
+    "nm": "정○혁",
+    "age": 20,
+    "occrde": "20261230",
+    "sexdstnDscd": "남자",
+    "occrAdres": "부산광역시 금정구 금단로 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2026-12-31",
+    "_lastSeen": "2026-12-31"
+  },
+  {
+    "nm": "김○용",
+    "age": 67,
+    "occrde": "20261231",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경상남도 양산시 평산로 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-31",
+    "_lastSeen": "2026-12-31"
+  },
+  {
+    "nm": "권○성",
+    "age": 15,
+    "occrde": "20261231",
+    "sexdstnDscd": "남자",
+    "occrAdres": "서울 서초구 효령로25길 ",
+    "writngTrgetDscd": "010",
+    "_firstSeen": "2026-12-31",
+    "_lastSeen": "2026-12-31"
+  },
+  {
+    "nm": "이○석",
+    "age": 76,
+    "occrde": "20261231",
+    "sexdstnDscd": "남자",
+    "occrAdres": "인천광역시 서해구 석남동 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-31",
+    "_lastSeen": "2026-12-31"
+  },
+  {
+    "nm": "서○일",
+    "age": 80,
+    "occrde": "20261231",
+    "sexdstnDscd": "남자",
+    "occrAdres": "서울 관악구 봉천동 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-31",
+    "_lastSeen": "2026-12-31"
   }
 ]
