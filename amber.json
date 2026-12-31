@@ -5728,5 +5728,15 @@
     "writngTrgetDscd": "062",
     "_firstSeen": "2026-12-30",
     "_lastSeen": "2026-12-31"
+  },
+  {
+    "nm": "홍○수",
+    "age": 73,
+    "occrde": "20261230",
+    "sexdstnDscd": "남자",
+    "occrAdres": "서울특별시 동대문구 천호대로83길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2026-12-31",
+    "_lastSeen": "2026-12-31"
   }
 ]
