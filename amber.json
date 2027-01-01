@@ -5808,5 +5808,25 @@
     "writngTrgetDscd": "070",
     "_firstSeen": "2026-12-31",
     "_lastSeen": "2027-01-01"
+  },
+  {
+    "nm": "노○분",
+    "age": 81,
+    "occrde": "20270101",
+    "sexdstnDscd": "여자",
+    "occrAdres": "충청북도 충주시 절골길 ",
+    "writngTrgetDscd": "070",
+    "_firstSeen": "2027-01-01",
+    "_lastSeen": "2027-01-01"
+  },
+  {
+    "nm": "김○범",
+    "age": 30,
+    "occrde": "20270101",
+    "sexdstnDscd": "남자",
+    "occrAdres": "경기 의정부시 가능동 ",
+    "writngTrgetDscd": "062",
+    "_firstSeen": "2027-01-01",
+    "_lastSeen": "2027-01-01"
   }
 ]
